@@ -1,0 +1,45 @@
+<!-- wp:template-part {"slug":"header","tagName":"header"} /-->
+<!-- wp:group {"layout":{"type":"constrained"},"tagName":"main"} -->
+<main class="wp-block-group"><!-- wp:group {"layout":{"type":"constrained"},"tagName":"section"} -->
+<section class="wp-block-group"><!-- wp:heading {"level":1,"fontSize":"xx-large"} -->
+<h1 class="wp-block-heading has-xx-large-font-size">Hi, I’m Your Name.</h1>
+<!-- /wp:heading --><!-- wp:paragraph -->
+<p>I’m a designer and developer who builds clear, useful things for small businesses.</p>
+<!-- /wp:paragraph --><!-- wp:buttons -->
+<div class="wp-block-buttons"><!-- wp:button -->
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="#work">See my work</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons --></section>
+<!-- /wp:group --><!-- wp:group {"layout":{"type":"constrained"},"tagName":"section"} -->
+<section id="work" class="wp-block-group"><!-- wp:heading -->
+<h2 class="wp-block-heading">Selected work</h2>
+<!-- /wp:heading --><!-- wp:query {"queryId":1,"query":{"perPage":6,"postType":"post","order":"desc","orderBy":"date","inherit":false},"align":"wide"} -->
+<div class="wp-block-query alignwide"><!-- wp:post-template {"layout":{"type":"grid","columnCount":3}} -->
+<!-- wp:post-featured-image {"isLink":true,"aspectRatio":"4/3"} /--><!-- wp:post-title {"isLink":true,"level":3,"fontSize":"large"} /--><!-- wp:post-excerpt {"excerptLength":20} /-->
+<!-- /wp:post-template --><!-- wp:query-no-results -->
+<!-- wp:paragraph -->
+<p>Your projects will appear here. Add a post for each one, with a featured image.</p>
+<!-- /wp:paragraph -->
+<!-- /wp:query-no-results --></div>
+<!-- /wp:query --></section>
+<!-- /wp:group --><!-- wp:group {"layout":{"type":"constrained"},"tagName":"section"} -->
+<section id="about" class="wp-block-group"><!-- wp:heading -->
+<h2 class="wp-block-heading">About</h2>
+<!-- /wp:heading --><!-- wp:paragraph -->
+<p>Write a few sentences about your background, what you do best and the kind of projects you want.</p>
+<!-- /wp:paragraph --><!-- wp:paragraph -->
+<p><strong>Skills:</strong> Web design · WordPress · Branding</p>
+<!-- /wp:paragraph --></section>
+<!-- /wp:group --><!-- wp:group {"layout":{"type":"constrained"},"tagName":"section"} -->
+<section id="contact" class="wp-block-group"><!-- wp:heading -->
+<h2 class="wp-block-heading">Get in touch</h2>
+<!-- /wp:heading --><!-- wp:paragraph -->
+<p>Have a project in mind? I’d love to hear about it.</p>
+<!-- /wp:paragraph --><!-- wp:buttons -->
+<div class="wp-block-buttons"><!-- wp:button -->
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="mailto:you@example.com">Email me</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons --></section>
+<!-- /wp:group --></main>
+<!-- /wp:group -->
+<!-- wp:template-part {"slug":"footer","tagName":"footer"} /-->
